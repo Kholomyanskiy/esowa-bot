@@ -1,0 +1,40 @@
+# Secrets
+.env
+config.local.py
+
+# Databases
+*.db
+*.fdb
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+
+# Offline packages (heavy)
+wheels/
+inst/
+*.whl
+*.tar.xz
+*.exe
+*.msix
+
+# Data (may contain personal info)
+data/feedback.db
+data/license_cache.json
+
+# Contracts / documents
+*.docx
+*.gdoc
+
+# OS
+.DS_Store
+Thumbs.db

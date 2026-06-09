@@ -1,0 +1,21 @@
+{
+  "mechanics": {
+    "123456789": {
+      "chat_id": 123456789,
+      "mechanic_db_id": 1,
+      "name": "Иван Петров",
+      "monthly_plan": 12000,
+      "active": true,
+      "lang": "ru"
+    }
+  },
+  "pending_tokens": {},
+  "admin_langs": {
+    "0": "ru"
+  },
+  "pins": {
+    "1": "0000"
+  },
+  "lang_temp": {},
+  "pin_attempts": {}
+}

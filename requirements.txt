@@ -1,0 +1,8 @@
+# Telegram бот
+python-telegram-bot[job-queue]==21.6
+
+# Firebird (если DB_TYPE = "firebird")
+fdb==2.0.2
+
+# MS SQL Server (если DB_TYPE = "mssql")
+pyodbc==5.1.0
